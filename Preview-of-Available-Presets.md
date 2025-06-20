@@ -3,6 +3,7 @@
 Look good on kitty only.
 
 
+
 Added by [@Veha0001](https://github.com/Veha0001)
 | Presets | `hypr/chan` | `md/boom` |
 |---------|---------|--------|
