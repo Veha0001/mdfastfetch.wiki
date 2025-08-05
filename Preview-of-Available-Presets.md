@@ -19,5 +19,5 @@ Here are the various presets included with MdFastfetch:
 |-------------|-------------------------------------------------------------------------------------------------------|
 | `hypr/chan` | ![hyprchan](https://github.com/user-attachments/assets/9076f473-ae8f-4153-8d88-0ff645237331)           |
 | `hypr/hichan` | ![hichan](https://github.com/user-attachments/assets/152fc865-6689-439b-8b1f-6dc365293c7d)           |
-| `md/boom` (gif) | ![mdboom](https://github.com/user-attachments/assets/3d6f9ce9-939e-439b-81c7-4d28f7f4d30f)           |
-| `md/vsburo` (gif) | ![Buro](https://github.com/user-attachments/assets/f46fbdfe-1e04-4680-a2b7-0622f5bddd6a)           |
+| (GIF):`md/boom` | ![mdboom](https://github.com/user-attachments/assets/3d6f9ce9-939e-439b-81c7-4d28f7f4d30f)           |
+| (GIF):`md/vsburo` | ![Buro](https://github.com/user-attachments/assets/f46fbdfe-1e04-4680-a2b7-0622f5bddd6a)           |
